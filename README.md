@@ -51,13 +51,13 @@ The project integrates two independent scientific libraries maintained in separa
 
 ```bash
 # Clone ABREAST repository
-git clone https://github.com/eloygarcia/abreast-modified.git third_party/abreast
+git clone git@github.com:IMPACT-project-UdG/abreast-modified.git third_party/abreast
 cd third_party/abreast
 git checkout main
 ```
 
 **Reference**: 
-- Repository: [`github.com/eloygarcia/abreast-modified`](https://github.com/eloygarcia/abreast-modified)
+- Repository: [`github.com/IMPACT-project-UdG/abreast-modified`](https://github.com/IMPACT-project-UdG/abreast-modified)
 - Original Publication: Pinto et al., Med Phys (2022), DOI: 10.1002/mp.16133
 - Documentation: `third_party/abreast/README.md` and `third_party/abreast/CHANGELOG.md`
 
@@ -67,7 +67,7 @@ git checkout main
 
 ```bash
 # Clone NiftySim repository (requires C++ build environment)
-git clone git@github.com:eloygarcia/niftysim.git third_party/niftysim
+git clone git@github.com:IMPACT-project-UdG/niftysim_migration_stable.git third_party/niftysim
 cd third_party/niftysim
 git checkout migration/ubuntu22-vtk91-stable
 ```
@@ -80,7 +80,7 @@ git checkout migration/ubuntu22-vtk91-stable
 - CMake 3.28.3+
 
 **Reference**:
-- Repository: [`github.com/eloygarcia/niftysim`](https://github.com/eloygarcia/niftysim)
+- Repository: [`github.com/IMPACT-project-UdG/niftysim_migration_stable`](https://github.com/IMPACT-project-UdG/niftysim_migration_stable)
 - Original Authors: Zeike Taylor, Stian Johnsen (UCL/CMIC)
 - Documentation: `third_party/niftysim/README.md` and `third_party/niftysim/CHANGELOG.md`
 - Modernization Details: `third_party/niftysim/PORTING_GCC11.md` (30 compatibility patches)
@@ -106,8 +106,8 @@ Alternatively, clone both repositories with a single command:
 or manually:
 
 ```bash
-git clone https://github.com/eloygarcia/abreast-modified.git third_party/abreast
-git clone git@github.com:eloygarcia/niftysim.git third_party/niftysim
+git clone git@github.com:IMPACT-project-UdG/abreast-modified.git third_party/abreast
+git clone git@github.com:IMPACT-project-UdG/niftysim_migration_stable.git third_party/niftysim
 cd third_party/niftysim && git checkout migration/ubuntu22-vtk91-stable
 ```
 

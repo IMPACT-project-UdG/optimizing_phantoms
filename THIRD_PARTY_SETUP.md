@@ -19,7 +19,7 @@ cd /path/to/optimizingCompression_unifiedFramework
 ```
 
 This script will:
-- Clone ABREAST from GitHub (HTTPS)
+- Clone ABREAST from GitHub (SSH)
 - Clone NiftySim from GitHub (SSH)
 - Checkout the correct branches
 - Handle existing directories gracefully
@@ -40,7 +40,7 @@ Generative model for creating synthetic compressed breast shapes using anatomica
 
 **Option 2: Manual clone**
 ```bash
-git clone https://github.com/eloygarcia/abreast-modified.git third_party/abreast
+git clone git@github.com:IMPACT-project-UdG/abreast-modified.git third_party/abreast
 cd third_party/abreast
 git checkout main
 ```
@@ -104,15 +104,7 @@ Before cloning NiftySim, ensure your system meets these requirements:
 
 **Option 2: Manual clone (requires SSH key configured)**
 ```bash
-git clone git@github.com:eloygarcia/niftysim.git third_party/niftysim
-cd third_party/niftysim
-git checkout migration/ubuntu22-vtk91-stable
-```
-
-**Option 3: Manual clone via HTTPS**
-```bash
-# Note: SSH is recommended but HTTPS is available
-git clone https://github.com/eloygarcia/niftysim.git third_party/niftysim
+git clone git@github.com:IMPACT-project-UdG/niftysim_migration_stable.git third_party/niftysim
 cd third_party/niftysim
 git checkout migration/ubuntu22-vtk91-stable
 ```
@@ -270,11 +262,11 @@ git pull origin migration/ubuntu22-vtk91-stable
 ## Support and Issues
 
 ### ABREAST Issues
-- Report issues: [github.com/eloygarcia/abreast-modified/issues](https://github.com/eloygarcia/abreast-modified/issues)
+- Report issues: [github.com/IMPACT-project-UdG/abreast-modified/issues](https://github.com/IMPACT-project-UdG/abreast-modified/issues)
 - Original repository: [github.com/UCL/abreast-generator](https://github.com/UCL/abreast-generator)
 
 ### NiftySim Issues
-- Report issues: [github.com/eloygarcia/niftysim/issues](https://github.com/eloygarcia/niftysim/issues)
+- Report issues: [github.com/IMPACT-project-UdG/niftysim_migration_stable/issues](https://github.com/IMPACT-project-UdG/niftysim_migration_stable/issues)
 - Original repository: [github.com/UCL/CMIC-Niftysim](https://github.com/UCL/CMIC-Niftysim)
 
 ## Related Documentation

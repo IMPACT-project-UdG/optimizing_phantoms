@@ -64,7 +64,7 @@ fi
 
 if [ ! -d "$ABREAST_DIR" ]; then
     echo "Cloning ABREAST repository..."
-    git clone https://github.com/eloygarcia/abreast-modified.git "$ABREAST_DIR"
+    git clone git@github.com:IMPACT-project-UdG/abreast-modified.git "$ABREAST_DIR"
     cd "$ABREAST_DIR"
     git checkout main
     cd - > /dev/null
@@ -104,7 +104,7 @@ fi
 
 if [ ! -d "$NIFTYSIM_DIR" ]; then
     echo "Cloning NiftySim repository (requires SSH key)..."
-    git clone git@github.com:eloygarcia/niftysim.git "$NIFTYSIM_DIR"
+    git clone git@github.com:IMPACT-project-UdG/niftysim_migration_stable.git "$NIFTYSIM_DIR"
     cd "$NIFTYSIM_DIR"
     git checkout migration/ubuntu22-vtk91-stable
     cd - > /dev/null

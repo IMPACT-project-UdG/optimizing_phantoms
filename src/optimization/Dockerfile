@@ -28,7 +28,7 @@ RUN pip3 install --no-cache-dir -r /home/optimization/requirements.txt
 
 ## copy niftysim
 # RUN cd /home/
-#RUN git clone -b migration/ubuntu22-vtk91-stable git@github.com:eloygarcia/niftysim.git
+#RUN git clone -b migration/ubuntu22-vtk91-stable git@github.com:IMPACT-project-UdG/niftysim_migration_stable.git
 
 # COPY ./niftysim /home/niftysim/
 # RUN mkdir -p /home/niftysim/build/
