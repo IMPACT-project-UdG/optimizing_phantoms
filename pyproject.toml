@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optimizing-compression-unified-framework"
+version = "0.1.0"
+description = "Unified research framework for breast compression analysis and synthetic shape modeling"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary / Research Use" }
+authors = [
+  { name = "Local Research Team" }
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "matplotlib",
+  "SimpleITK",
+  "vtk>=9.3.0,<10",
+  "dataclasses; python_version < '3.7'"
+]
+
+[project.optional-dependencies]
+notebook = [
+  "jupyterlab",
+  "ipython",
+  "ipykernel",
+  "pyvista[jupyter]>=0.45"
+]
+
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests", "third_party/abreast/tests"]

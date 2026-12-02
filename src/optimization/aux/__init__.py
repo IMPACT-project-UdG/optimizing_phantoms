@@ -1,0 +1,2 @@
+#from toCompress import compressionFunction
+#from compDistances import computeDistances

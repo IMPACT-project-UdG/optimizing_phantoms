@@ -1,0 +1,12 @@
+numpy
+matplotlib
+pandas
+dataclasses
+scipy
+
+jupyterlab
+ipython
+ipykernel
+
+SimpleITK
+vtk==9.3.0

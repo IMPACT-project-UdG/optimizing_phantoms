@@ -1,0 +1,9 @@
+numpy
+pandas
+vtk>=9.3.0,<10
+matplotlib
+scipy
+ipython
+jupyterlab
+ipykernel
+pyvista>=0.45

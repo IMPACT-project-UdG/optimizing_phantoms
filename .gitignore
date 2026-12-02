@@ -1,0 +1,169 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Large Data Files & Medical Datasets (sensitive patient data - HIPAA)
+Data/
+*.nrrd
+*.nii
+*.nii.gz
+*.dcm
+*.dicom
+
+# Third Party Libraries (maintained separately)
+# ABREAST generative model (breast shape synthesis)
+third_party/abreast/
+# NiftySim biomechanical simulation engine
+third_party/niftysim/
+
+# Model & Optimization Outputs
+*.vtk
+*.vtp
+*.stl
+*.obj
+*.ply
+output_meshes/
+optimization_results/
+generated_shapes/
+*.npy
+*.pkl
+*.pickle
+
+# Temporary & Build Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*~
+.tmp/
+temp/
+tmp/
+
+# Docker
+*.log
+docker-compose.override.yml
+.docker/
+
+# Test & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+pytest.ini
+
+# Documentation
+docs/_build/
+site/
+*.egg-info
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.lnk
+*.pdb
+
+# IDE Extensions
+*.sublime-workspace
+*.sublime-project
+.netrc
+
+# Misc Development
+.env
+.env.local
+*.cfg
+config.local.*
+local_settings.py
+
+# Checkpoint & State Files (Jupyter)
+.last_run_state
+checkpoint.json
+
+# Results & Reports (from optimization)
+results/
+reports/
+*.csv
+!temporal_data/*.csv
+comparison_results/
+validation_reports/
+
+# External Tool Outputs (ItkToCGAL)
+*.mesh
+*.nifti
+*.nifti.gz
+mesh_output/
+
+# Conda & Environment
+.conda
+conda-env.yml
+
+# Profiling & Debugging
+*.prof
+*.profile
+.venv/
+.pytype/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Cache Files
+.cache/
+*.cache
+
+# Keep these important files
+!.gitkeep
+!temporal_data/
+!notebooks/

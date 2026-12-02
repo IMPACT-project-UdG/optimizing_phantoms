@@ -1,0 +1,20 @@
+services:
+  modelling:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: biomechanical-modeling
+    working_dir: /workspace
+    volumes:
+      - ../..:/workspace
+      - ../../Data:/data
+    ports:
+      - "8888:8888"
+    environment:
+      PYTHONPATH: /workspace
+      JUPYTER_TOKEN: ""
+    command: >
+      bash -lc "jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root
+      --ServerApp.token='' --ServerApp.password='' --ServerApp.allow_origin='*'"
+    stdin_open: true
+    tty: true
